@@ -2,6 +2,7 @@
   "name": "swiggyclone",
   "version": "1.0.0",
   "scripts": {
+   "build": "parcel build index.html --dist-dir dist --public-url ./",
     "test": "echo \"Error: no test specified\" && exit 1"
   },
   "author": "",
